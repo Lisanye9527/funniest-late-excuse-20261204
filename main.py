@@ -1,3 +1,11 @@
+"""Funniest Late Excuse: One Sentence, Judged (make.fun, program/v1).
+
+Writes a single-sentence excuse for arriving late to a meeting to
+$MAKEFUN_OUTPUT_DIR/entry.txt (default /output). No network, no input
+data, no dependencies; the output is exactly the sentence below, with
+no trailing newline and no extra characters.
+"""
+
 import os
 
 EXCUSE = "My cat sat on my face and I didn't want to risk a felony charge by moving her."
